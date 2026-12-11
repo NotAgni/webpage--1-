@@ -11,17 +11,17 @@ window.SITE = {
   team: [
     // Advocates first, then clerks. Each person needs their own photo file in images/ (same name as below).
     { photo: "images/advocate-1.webp", phone: "+919447201090",
-      en: { name: "Adv. C.R. Pranakumar", role: "Advocate", about: "Short line about this person: 25 Years of Experience, Fluent in Malayalam, English, courts handled." },
-      ml: { name: "അഡ്വക്കേറ്റ് സി.ആർ. പ്രാനാകുമർ", role: "അഡ്വക്കേറ്റ്", about: "ഈ വ്യക്തിയെക്കുറിച്ച് ഒരു ചെറിയ വിവരണം." } },
+      en: { name: "Adv. C.R. Pranakumar", role: "Advocate", about: "A distinguished legal professional known for his extensive courtroom experience, strong advocacy skills, and thorough understanding of legal proceedings. 25 Years of Experience, Fluent in Malayalam, English,Committed to providing dedicated legal representation and pursuing justice with integrity and professionalism." },
+      ml: { name: "അഡ്വക്കേറ്റ് സി.ആർ. പ്രാനാകുമർ", role: "അഡ്വക്കേറ്റ്", about: "സമഗ്രമായ കോടതി പരിചയവും മികച്ച വാദപ്രതിവാദ ശേഷിയും നിയമനടപടികളിലുള്ള ആഴത്തിലുള്ള അറിവും കൈമുതലായുള്ള പ്രഗത്ഭനായ നിയമവിദഗ്ധൻ. മലയാളത്തിലും ഇംഗ്ലീഷിലും ഒരുപോലെ പ്രാവീണ്യമുള്ള അദ്ദേഹം, സത്യസന്ധതയും പ്രൊഫഷണൽ മികവും ഉയർത്തിപ്പിടിച്ചുകൊണ്ട് കക്ഷികൾക്ക് സമർപ്പിതമായ നിയമസഹായവും നീതിക്കായുള്ള ശക്തമായ നിയമപ്രാതിനിധ്യവും ഉറപ്പാക്കുന്നു" } },
     { photo: "images/advocate-2.webp", phone: "+91 9447 210986",
-      en: { name: "Adv. Asha. S. Panicker", role: "Advocate", about: "Short line about this person: 29 Years of Experience, Fluent in Malayalam, English, courts handled." },
-      ml: { name: "അഡ്വക്കേറ്റ് ആശ എസ് പാനിക്കർ", role: "അഡ്വക്കേറ്റ്", about: "ഈ വ്യക്തിയെക്കുറിച്ച് ഒരു ചെറിയ വിവരണം." } },
+      en: { name: "Adv. Asha. S. Panicker", role: "Advocate", about: "A distinguished legal professional recognised for her extensive courtroom experience, meticulous legal approach, and strong advocacy skills. Fluent in Malayalam and English, she is dedicated to safeguarding her clients' interests through thoughtful legal counsel, effective representation, and an unwavering commitment to justice. 29 Years of Experience, Fluent in Malayalam, English." },
+      ml: { name: "അഡ്വക്കേറ്റ് ആശ എസ് പാനിക്കർ", role: "അഡ്വക്കേറ്റ്", about: "സമഗ്രമായ കോടതി പരിചയവും സൂക്ഷ്മമായ നിയമസമീപനവും മികച്ച വാദപ്രതിവാദ ശേഷിയും കൊണ്ട് ശ്രദ്ധേയയായ പ്രഗത്ഭയായ നിയമവിദഗ്ധ. മലയാളത്തിലും ഇംഗ്ലീഷിലും ഒരുപോലെ പ്രാവീണ്യമുള്ള അവർ, കക്ഷികളുടെ താൽപ്പര്യങ്ങൾ സംരക്ഷിക്കുന്നതിനും ഫലപ്രദമായ നിയമപ്രാതിനിധ്യം ഉറപ്പാക്കുന്നതിനും നീതിയോടുള്ള അചഞ്ചലമായ പ്രതിബദ്ധതയോടെ പ്രവർത്തിക്കുന്നു." } },
     { photo: "images/clerk-1.webp", phone: "+91 9746 455144",
-      en: { name: "BalaKrishnan", role: "Senior Clerk", about: "Short line about this person: experience, courts handled." },
-      ml: { name: "ബാലക്രിഷ്ണൻ", role: "സീനിയർ ക്ലർക്ക്", about: "ഈ വ്യക്തിയെക്കുറിച്ച് ഒരു ചെറിയ വിവരണം." } },
-    { photo: "images/clerk-2.webp", phone: "+91 00000 00000",
-      en: { name: "Anila", role: "Clerk", about: "Short line about this person: experience, courts handled." },
-      ml: { name: "അനില", role: "ക്ലർക്ക്", about: "ഈ വ്യക്തിയെക്കുറിച്ച് ഒരു ചെറിയ വിവരണം." } }
+      en: { name: "BalaKrishnan", role: "Senior Clerk", about: "A highly experienced and dependable member of our legal team, BalaKrishnan has been an invaluable part of our practice. With extensive knowledge of court procedures, documentation, case management, and coordination across various courts, his dedication, efficiency, and commitment play an essential role in ensuring the smooth handling of our legal proceedings. His experience and continued support are deeply valued., courts handled : Neyyattinkara, Thiruvananthapuram, Kattakada, Nedumangad" },
+      ml: { name: "ബാലക്രിഷ്ണൻ", role: "സീനിയർ ക്ലർക്ക്", about: "ഞങ്ങളുടെ നിയമകാര്യാലയത്തിലെ ഏറെ പരിചയസമ്പന്നനും വിശ്വസ്തനുമായ ഒരു പ്രധാന അംഗമാണ് ബാലകൃഷ്ണൻ. കോടതി നടപടിക്രമങ്ങൾ, കേസ് സംബന്ധമായ രേഖകൾ, കേസ് മാനേജ്മെന്റ്, വിവിധ കോടതികളുമായുള്ള ഏകോപനം എന്നിവയിൽ അദ്ദേഹത്തിനുള്ള വിപുലമായ പരിചയവും അറിവും നിയമനടപടികൾ സുഗമമായി മുന്നോട്ടുകൊണ്ടുപോകുന്നതിൽ നിർണായക പങ്കുവഹിക്കുന്നു. അദ്ദേഹത്തിന്റെ ആത്മാർത്ഥമായ സേവനവും കാര്യക്ഷമതയും നിരന്തരമായ പിന്തുണയും ഞങ്ങളുടെ നിയമപ്രവർത്തനങ്ങൾക്ക് ഏറെ വിലപ്പെട്ടതാണ്.കൈകാര്യം ചെയ്ത കോടതികൾ: നെയ്യാറ്റിൻകര, തിരുവനന്തപുരം, കാട്ടാക്കട, നെടുമങ്ങാട്" } },
+    { photo: "images/clerk-2.webp", phone: "0471  3587985",
+      en: { name: "Anila", role: "Clerk", about: "Anila is a valued member of our legal team, contributing to the smooth and efficient functioning of our practice. Her dedication to handling legal documentation, coordinating court-related matters, and assisting with day-to-day proceedings reflects her commitment and professionalism. Her sincere efforts and dependable support are greatly appreciated., courts handled : Neyyattinkara, Thiruvananthapuram, Kattakada, Nedumangad" },
+      ml: { name: "അനില", role: "ക്ലർക്ക്", about: "ഞങ്ങളുടെ നിയമകാര്യാലയത്തിലെ വിലപ്പെട്ട ഒരു അംഗമാണ് അനില. നിയമപരമായ രേഖകൾ കൈകാര്യം ചെയ്യുന്നതിലും കോടതി സംബന്ധമായ കാര്യങ്ങൾ ഏകോപിപ്പിക്കുന്നതിലും ദൈനംദിന നിയമനടപടികൾക്ക് ആവശ്യമായ സഹായങ്ങൾ നൽകുന്നതിലും അവർ പുലർത്തുന്ന ആത്മാർത്ഥതയും കാര്യക്ഷമതയും പ്രശംസനീയമാണ്. അവരുടെ സമർപ്പിതമായ പ്രവർത്തനവും വിശ്വസ്തമായ പിന്തുണയും ഞങ്ങളുടെ നിയമപ്രവർത്തനങ്ങൾക്ക് ഏറെ വിലപ്പെട്ടതാണ്.കൈകാര്യം ചെയ്ത കോടതികൾ: നെയ്യാറ്റിൻകര, തിരുവനന്തപുരം, കാട്ടാക്കട, നെടുമങ്ങാട്" } }
   ],
   en: {
     seoTitle: "Advocate in Neyyattinkara & Trivandrum | R. Rajeshkumar",
@@ -34,8 +34,8 @@ window.SITE = {
     aboutH: "About the advocate",
     aboutIntro: "Advocate R. Rajeshkumar is a lawyer practising in Neyyattinkara and Thiruvananthapuram (Trivandrum), representing clients in civil and criminal courts.",
     aboutPoints: ["Practises in the civil and criminal courts at Neyyattinkara, Thiruvananthapuram, Kattakada and Nedumangad",
-                  "[Years] years of experience in court representation",
-                  "Qualifications: [to be added]",
+                  "19 years of experience in court representation",
+                  "Qualifications: BAL, LLB",
                   "Consultations in Malayalam, English, Tamil"],
     areasH: "Professional legal services",
     areasIntro: "Committed to protecting clients' legal rights and interests through dedicated representation, professional guidance and effective legal support.",
@@ -71,9 +71,9 @@ window.SITE = {
     aboutH: "അഡ്വക്കേറ്റിനെ കുറിച്ച്",
     aboutIntro: "നെയ്യാറ്റിൻകരയിലും തിരുവനന്തപുരത്തും പ്രാക്ടീസ് ചെയ്യുന്ന അഭിഭാഷകനാണ് അഡ്വക്കേറ്റ് ആർ. രാജേഷ്കുമാർ. സിവിൽ, ക്രിമിനൽ കോടതികളിൽ ക്ലയന്റുകൾക്കായി ഹാജരാകുന്നു.",
     aboutPoints: ["നെയ്യാറ്റിൻകര, തിരുവനന്തപുരം, കാട്ടാക്കട, നെടുമങ്ങാട് എന്നിവിടങ്ങളിലെ സിവിൽ, ക്രിമിനൽ കോടതികളിൽ പ്രാക്ടീസ്",
-                  "കോടതി വ്യവഹാരത്തിൽ [വർഷം] വർഷത്തെ പരിചയം",
-                  "എൻറോൾമെന്റ് നമ്പറും യോഗ്യതകളും: [ചേർക്കണം]",
-                  "[ഭാഷകൾ] ഭാഷകളിൽ കൂടിയാലോചന"],
+                  "കോടതി വ്യവഹാരത്തിൽ 19 വർഷത്തെ പരിചയം",
+                  "എൻറോൾമെന്റ് നമ്പറും യോഗ്യതകളും: BAL, LLB",
+                  " ഇംഗ്ലീഷ്, മലയാളം, തമിഴ് ഭാഷകളിൽ കൂടിയാലോചനകൾ"],
     areasH: "പ്രൊഫഷണൽ നിയമ സേവനങ്ങൾ",
     areasIntro: "ക്ലയന്റുകളുടെ നിയമപരമായ അവകാശങ്ങളും താൽപര്യങ്ങളും സമർപ്പിതമായ വാദം, പ്രൊഫഷണൽ മാർഗനിർദേശം, ഫലപ്രദമായ നിയമസഹായം എന്നിവയിലൂടെ സംരക്ഷിക്കാൻ പ്രതിജ്ഞാബദ്ധം.",
     areas: [["ക്രിമിനൽ നിയമം", "ക്രിമിനൽ കേസുകളിലെ പ്രതിരോധം, ജാമ്യാപേക്ഷകൾ, കോടതിയിൽ ഹാജരാകൽ."],
@@ -98,3 +98,4 @@ window.SITE = {
     note: "ഈ വെബ്സൈറ്റ് പൊതുവിവരങ്ങൾ മാത്രമാണ് നൽകുന്നത്. ഇത് പരസ്യമോ ക്ഷണമോ അല്ല."
   }
 };
+a
