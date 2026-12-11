@@ -19,7 +19,7 @@ window.SITE = {
     { photo: "images/clerk-1.webp", phone: "+91 9746 455144",
       en: { name: "BalaKrishnan", role: "Senior Clerk", about: "A highly experienced and dependable member of our legal team, BalaKrishnan has been an invaluable part of our practice. With extensive knowledge of court procedures, documentation, case management, and coordination across various courts, his dedication, efficiency, and commitment play an essential role in ensuring the smooth handling of our legal proceedings. His experience and continued support are deeply valued., courts handled : Neyyattinkara, Thiruvananthapuram, Kattakada, Nedumangad" },
       ml: { name: "ബാലക്രിഷ്ണൻ", role: "സീനിയർ ക്ലർക്ക്", about: "ഞങ്ങളുടെ നിയമകാര്യാലയത്തിലെ ഏറെ പരിചയസമ്പന്നനും വിശ്വസ്തനുമായ ഒരു പ്രധാന അംഗമാണ് ബാലകൃഷ്ണൻ. കോടതി നടപടിക്രമങ്ങൾ, കേസ് സംബന്ധമായ രേഖകൾ, കേസ് മാനേജ്മെന്റ്, വിവിധ കോടതികളുമായുള്ള ഏകോപനം എന്നിവയിൽ അദ്ദേഹത്തിനുള്ള വിപുലമായ പരിചയവും അറിവും നിയമനടപടികൾ സുഗമമായി മുന്നോട്ടുകൊണ്ടുപോകുന്നതിൽ നിർണായക പങ്കുവഹിക്കുന്നു. അദ്ദേഹത്തിന്റെ ആത്മാർത്ഥമായ സേവനവും കാര്യക്ഷമതയും നിരന്തരമായ പിന്തുണയും ഞങ്ങളുടെ നിയമപ്രവർത്തനങ്ങൾക്ക് ഏറെ വിലപ്പെട്ടതാണ്.കൈകാര്യം ചെയ്ത കോടതികൾ: നെയ്യാറ്റിൻകര, തിരുവനന്തപുരം, കാട്ടാക്കട, നെടുമങ്ങാട്" } },
-    { photo: "images/clerk-2.webp", phone: "0471  3587985",
+    { photo: "images/clerk-2.webp", phone: "0471 3587985",
       en: { name: "Anila", role: "Clerk", about: "Anila is a valued member of our legal team, contributing to the smooth and efficient functioning of our practice. Her dedication to handling legal documentation, coordinating court-related matters, and assisting with day-to-day proceedings reflects her commitment and professionalism. Her sincere efforts and dependable support are greatly appreciated., courts handled : Neyyattinkara, Thiruvananthapuram, Kattakada, Nedumangad" },
       ml: { name: "അനില", role: "ക്ലർക്ക്", about: "ഞങ്ങളുടെ നിയമകാര്യാലയത്തിലെ വിലപ്പെട്ട ഒരു അംഗമാണ് അനില. നിയമപരമായ രേഖകൾ കൈകാര്യം ചെയ്യുന്നതിലും കോടതി സംബന്ധമായ കാര്യങ്ങൾ ഏകോപിപ്പിക്കുന്നതിലും ദൈനംദിന നിയമനടപടികൾക്ക് ആവശ്യമായ സഹായങ്ങൾ നൽകുന്നതിലും അവർ പുലർത്തുന്ന ആത്മാർത്ഥതയും കാര്യക്ഷമതയും പ്രശംസനീയമാണ്. അവരുടെ സമർപ്പിതമായ പ്രവർത്തനവും വിശ്വസ്തമായ പിന്തുണയും ഞങ്ങളുടെ നിയമപ്രവർത്തനങ്ങൾക്ക് ഏറെ വിലപ്പെട്ടതാണ്.കൈകാര്യം ചെയ്ത കോടതികൾ: നെയ്യാറ്റിൻകര, തിരുവനന്തപുരം, കാട്ടാക്കട, നെടുമങ്ങാട്" } }
   ],
@@ -98,4 +98,3 @@ window.SITE = {
     note: "ഈ വെബ്സൈറ്റ് പൊതുവിവരങ്ങൾ മാത്രമാണ് നൽകുന്നത്. ഇത് പരസ്യമോ ക്ഷണമോ അല്ല."
   }
 };
-a
